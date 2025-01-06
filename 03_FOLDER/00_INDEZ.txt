@@ -1,0 +1,23 @@
+TOPIC : STATES IN REACT 
+
+1)COUNTER : COUNTER BANYA BUT UI M RENDER NAHI HUI. 
+
+2)THREE IMPORTANT THINGS IN REACT : 
+A)COMPONENTS
+B)PROPS 
+C)HOOKS 
+
+3)HOOKS : Hooks are special functions in React that let one use state and other React features within functional components. Before hooks, these features were exclusive to class components.
+
+
+4)useState : OUR FIRST HOOK 
+
+useState : useState is a React Hook that lets you add a state variable to your component.
+->const [state, setState] = useState(initialState)
+
+5)OUR ASSINGMENT : CREATE LIKE BUTTON USING USESTATE. 
+
+
+
+
+
